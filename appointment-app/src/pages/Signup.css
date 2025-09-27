@@ -1,0 +1,123 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+  background: linear-gradient(120deg, #e0eafc 0%, #cfdef3 100%);
+}
+
+.signup-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.signup-box {
+  background: #fff;
+  padding: 40px 32px;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.13);
+  width: 370px;
+  transition: box-shadow 0.2s;
+}
+
+.signup-box:hover {
+  box-shadow: 0 12px 40px rgba(0,123,255,0.13);
+}
+
+.signup-title {
+  text-align: center;
+  color: #007bff;
+  margin-bottom: 24px;
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.signup-box input,
+.signup-box select {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border: 1.5px solid #cce0ff;
+  border-radius: 8px;
+  background: #f4f8ff;
+  font-size: 15px;
+  transition: border 0.2s;
+}
+
+.signup-box input:focus,
+.signup-box select:focus {
+  border: 1.5px solid #007bff;
+  outline: none;
+}
+
+.signup-button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #007bff 60%, #00c6ff 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 14px;
+  box-shadow: 0 2px 8px rgba(0,123,255,0.08);
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.signup-button:hover {
+  background: linear-gradient(90deg, #005fa3 60%, #007bff 100%);
+  box-shadow: 0 4px 16px rgba(0,123,255,0.13);
+}
+
+.error {
+  color: #dc3545;
+  font-size: 0.95rem;
+  margin-top: -8px;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.status-popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 28px 36px;
+  background: linear-gradient(90deg, #28a745 60%, #43e97b 100%);
+  color: white;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 22px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+  z-index: 9999;
+  animation: fadeInOut 5s ease-in-out forwards;
+}
+
+.status-icon {
+  font-size: 44px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.success-popup {
+  background: linear-gradient(90deg, #28a745 60%, #43e97b 100%);
+}
+
+.error-popup {
+  background: linear-gradient(90deg, #dc3545 60%, #ff758c 100%);
+}
+
+.status-message {
+  font-weight: bold;
+  font-size: 19px;
+}
+
+@keyframes fadeInOut {
+  0% { opacity: 0; transform: scale(0.95) translate(-50%, -50%);}
+  10% { opacity: 1; transform: scale(1) translate(-50%, -50%);}
+  90% { opacity: 1; transform: scale(1) translate(-50%, -50%);}
+  100% { opacity: 0; transform: scale(0.95) translate(-50%, -50%);}
+}
